@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pressione</title>
+<style>
+  body { font: 17px -apple-system, system-ui, sans-serif; display: grid; place-items: center; min-height: 100vh; margin: 0; text-align: center; color: #333; }
+  a { display: inline-block; margin-top: 16px; padding: 14px 24px; background: #ed4d3d; color: #fff; border-radius: 14px; text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+<div>
+  <p>Ritorno all'app Pressione…</p>
+  <a id="open" href="#">Apri l'app</a>
+</div>
+<script>
+  // Rimanda il codice di autorizzazione Withings all'app iPhone.
+  var target = "pressione://callback" + location.search;
+  document.getElementById("open").href = target;
+  if (location.search) location.replace(target);
+</script>
+</body>
+</html>
